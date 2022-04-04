@@ -36,16 +36,22 @@ This is an array of bot instances that can display server status information acr
 ### "discordBotTocken"
 The Discord Bot Token for your bot. Make sure you've created a bot that has joined the server you're attempting to configure this for.
 
+Tokens follow a format like such:
+`MjE5NTE5OTk0MDUxMDM1MTQ3.CqTCYw.SFAbKtfK3ydTy1jx2-fTHUJqsPo`
+
 ### "serverStatusChanelId"
 The channel the bot will be sending/updating messages to.
+
+Channel IDs follow a format like such:
+`219559668236681216`
 
 ![Discord Channel ID Copy](https://docs.discordsrv.com/images/copy_channel_id.png)
 
 ### "server_type"
-The type of server the bot is status monitoring. Purely for display purposes. Can be disabled by setting "minimal" to true.
+The type of server the bot is status monitoring. Purely for display purposes. Can be disabled by setting ["minimal"](https://github.com/rizkychi/game-status-discordbot-selfhosted/wiki/Configuration#minimal) to true.
 
 ### "server_host" and "server_port"
-The IP and port for the gameserver being monitored. Display of this IP can be disabled by setting "minimal" to true.
+The IP and port for the gameserver being monitored. Display of this IP can be disabled by setting ["minimal"](https://github.com/rizkychi/game-status-discordbot-selfhosted/wiki/Configuration#minimal) to true.
 
 ### "server_name"
 The name of the status instance.
@@ -63,7 +69,7 @@ Color of the Discord embed. Must be HEX.
 Displays a "Connect" button, and propmpts user with a link once clicked. Format: `steam://conect/(ip):(port)`
 
 ### "minimal"
-Displays a less information dense version of the embed panel. Disables "server_type", "server_host", "server_port"
+Displays a less information dense version of the embed panel. Disables ["server_type"](https://github.com/rizkychi/game-status-discordbot-selfhosted/wiki/Configuration#server_type), ["server_host"](https://github.com/rizkychi/game-status-discordbot-selfhosted/wiki/Configuration#server_host-and-server_port), ["server_port"](https://github.com/rizkychi/game-status-discordbot-selfhosted/wiki/Configuration#server_host-and-server_port)
 
 ### "server_enable_playerlist"
 Whether or not to display a playerlist within the embed. Limits past a few players.
