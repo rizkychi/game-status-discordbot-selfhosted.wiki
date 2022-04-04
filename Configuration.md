@@ -1,7 +1,9 @@
-* Open `src/config.json` in your favorite text editor.
+Open `src/config.json` in your favorite text editor.
+
      ```sh
      nano config.json
      ````
+## Global
 ### "webServerHost"
 The IP that the web server will be created on. If you're having issues with your player graph not showing up, change this to your public IP.
 
@@ -28,7 +30,7 @@ false = 12 hr
 true = 24 hr
 ```
 
-### "instances"
+## Instances
 This is an array of bot instances that can display server status information across multiple discord bots. Further documentation in [Instance Configuration](https://github.com/rizkychi/game-status-discordbot-selfhosted/wiki/Instance-Configuration)
 
 ### "discordBotTocken"
@@ -68,3 +70,14 @@ Whether or not to display a playerlist within the embed. Limits past a few playe
 
 ### "server_enable_graph"
 Whether or not to display a player count graph. Displays 1 day worth of information. Graph color will match Discord Embed color.
+
+
+
+***
+
+
+Below is an example of a configured instance, pretty much how it come default in the configuration. Labeled are the fields in which are filled from the config.
+
+![Instance Example](http://img.firav.us/images/2022/04/04/Discord_2022-04-04_18-15-48.png)
+
+_Note: server_game is server_type in config_
