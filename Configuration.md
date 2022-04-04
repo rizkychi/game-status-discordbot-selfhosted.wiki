@@ -1,8 +1,8 @@
 Open `src/config.json` in your favorite text editor.
 
-     ```sh
-     nano config.json
-     ````
+```sh
+nano config.json
+````
 ## Global
 ### "webServerHost"
 The IP that the web server will be created on. If you're having issues with your player graph not showing up, change this to your public IP.
