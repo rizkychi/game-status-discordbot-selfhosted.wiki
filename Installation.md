@@ -2,12 +2,17 @@
 * NVM (v0.38.0)
 * Node.js (latest)
 * NPM (latest)
+* [Discord Bot](https://github.com/rizkychi/game-status-discordbot-selfhosted/wiki/Installation#discord-bot)
 
 ### Dependencies
 * chartjs-node-canvas (^3.2.0)
 * discord.js (^13.2.0)
 * dotenv (^10.0.0)
 * gamedig (^3.0.7)
+
+### Discord Bot
+Since this is a self hosted script, it is required that you have a Discord Bot set up and ready with a token.
+This [article](https://help.pebblehost.com/en/article/how-to-invite-your-bot-to-a-discord-server-1asdlyg/) explains how to invite said Discord Bot to your server/guild.
 
 ### Installation
 1. Perform as root user
