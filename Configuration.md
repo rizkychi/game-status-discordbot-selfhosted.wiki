@@ -48,7 +48,7 @@ Channel IDs follow a format like such:
 ![Discord Channel ID Copy](https://docs.discordsrv.com/images/copy_channel_id.png)
 
 ### "server_type"
-The type of server the bot is status monitoring. Purely for display purposes. Can be disabled by setting ["minimal"](https://github.com/rizkychi/game-status-discordbot-selfhosted/wiki/Configuration#minimal) to true.
+The type of server the bot is status monitoring. Used for determining the [gamedig protocol](https://github.com/gamedig/node-gamedig#games-list) to ping the monitored server with. Display of this can be disabled by setting ["minimal"](https://github.com/rizkychi/game-status-discordbot-selfhosted/wiki/Configuration#minimal) to true.
 
 ### "server_host" and "server_port"
 The IP and port for the gameserver being monitored. Display of this IP can be disabled by setting ["minimal"](https://github.com/rizkychi/game-status-discordbot-selfhosted/wiki/Configuration#minimal) to true.
